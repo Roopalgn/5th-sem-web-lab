@@ -1,0 +1,5 @@
+club/includes/config.php
+club/storage/uploads/*
+!club/storage/uploads/.htaccess
+!club/storage/uploads/.gitkeep
+.env
